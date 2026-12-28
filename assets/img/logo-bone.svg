@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Иллюзия объективности</title>
+  <desc id="desc">Монограмма ИО в квадратной рамке с оранжевой диагональю</desc>
+  <g fill="none" stroke="#F3F3EF" stroke-linecap="butt" stroke-linejoin="miter">
+    <rect x="10" y="10" width="108" height="108" stroke-width="2.5"/>
+    <path d="M34 34V94M58 34V94M34 94L58 34" stroke-width="12"/>
+    <ellipse cx="85" cy="64" rx="10" ry="30" stroke-width="12"/>
+  </g>
+  <path d="M75 98L94 30" fill="none" stroke="#E5482B" stroke-width="5.5"/>
+</svg>

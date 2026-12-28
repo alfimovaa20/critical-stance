@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Иллюзия объективности</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070A25">
+  <style>
+    :root {
+      color-scheme: dark;
+      --paper: #F2F2ED;
+      --night: #070A25;
+      --violet: #A45CFF;
+      --orange: #E5482B;
+      --muted: rgba(242, 242, 237, 0.64);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--night);
+      color: var(--paper);
+    }
+
+    body {
+      font-family: "Golos Text", "Segoe UI", Arial, sans-serif;
+    }
+
+    .line {
+      height: 2px;
+      background: linear-gradient(90deg, var(--orange), var(--violet) 55%, rgba(164, 92, 255, 0.1));
+    }
+
+    .wrap {
+      width: min(100% - 32px, 980px);
+      margin-inline: auto;
+      padding: clamp(42px, 7vw, 96px) 0 clamp(56px, 9vw, 120px);
+    }
+
+    .topline {
+      margin: 0 0 clamp(48px, 8vw, 100px);
+      color: var(--violet);
+      font-family: "JetBrains Mono", Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .mark {
+      width: 68px;
+      height: 68px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
+      font-size: clamp(112px, 24vw, 260px);
+      font-weight: 700;
+      line-height: 0.78;
+      letter-spacing: -0.03em;
+    }
+
+    .lead {
+      margin: 30px 0 0;
+      font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
+      font-size: clamp(30px, 4vw, 54px);
+      font-weight: 600;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .text {
+      max-width: 46ch;
+      margin: 20px 0 30px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    .home {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 14px 20px;
+      color: var(--night);
+      background: var(--paper);
+      border: 1px solid var(--paper);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .home:hover {
+      background: transparent;
+      color: var(--paper);
+    }
+
+    .home:focus-visible {
+      outline: 2px solid var(--violet);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="line" aria-hidden="true"></div>
+  <main class="wrap">
+    <p class="topline">[ 404 ] / СТРАНИЦА НЕ НАЙДЕНА</p>
+    <svg class="mark" viewBox="0 0 128 128" aria-hidden="true">
+      <g fill="none" stroke="#F2F2ED" stroke-width="12">
+        <rect x="10" y="10" width="108" height="108" stroke-width="2.5"/>
+        <path d="M34 34V94M58 34V94M34 94L58 34"/>
+        <ellipse cx="85" cy="64" rx="10" ry="30"/>
+      </g>
+      <path d="M75 98L94 30" fill="none" stroke="#E5482B" stroke-width="5.5"/>
+    </svg>
+    <h1>404</h1>
+    <p class="lead">Такой страницы нет.</p>
+    <p class="text">Проверьте адрес или вернитесь на главную страницу курса.</p>
+    <a class="home" id="home-link" href="/critical-stance/">На главную</a>
+  </main>
+  <script>
+    (() => {
+      const repo = '/critical-stance/';
+      const base = window.location.pathname.startsWith(repo) ? repo : '/';
+      const link = document.getElementById('home-link');
+      if (link) link.href = base;
+    })();
+  </script>
+</body>
+</html>
