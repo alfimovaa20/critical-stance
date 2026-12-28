@@ -160,6 +160,7 @@ body {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a {
@@ -1233,15 +1234,14 @@ summary {
 }
 
 /* about */
-.about-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.88fr);
-  gap: clamp(24px, 4vw, 48px);
-  align-items: start;
+.about-photo {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
 }
 
-.about-photo {
-  margin: 0;
+#about .section-rail {
+  position: static;
 }
 
 .about-photo img {
@@ -2145,14 +2145,6 @@ summary {
 
   .section-index {
     margin-bottom: 12px;
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .about-photo {
-    max-width: 620px;
   }
 }
 
